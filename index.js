@@ -5,8 +5,8 @@ const app = express();
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(bodyParser.json());
 
-const BOT_TOKEN = 'твой_BOT_TOKEN_здесь'; // Скрыто на сервере
-const CHAT_ID = 'твой_CHAT_ID_здесь'; // Скрыто на сервере
+const BOT_TOKEN = '8084666050:AAEPlEeb3mjzMsjZ9ejAhjZy9naK0HT0d9U'; // Скрыто на сервере
+const CHAT_ID = '7532750407'; // Скрыто на сервере
 
 app.post('/send', async (req, res) => {
   const { missingPerson, unit, contact } = req.body;
